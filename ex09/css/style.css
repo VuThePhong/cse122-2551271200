@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 28px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef3f9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+.the-cv {
+    width: 100%;
+    max-width: 860px;
+    min-height: 320px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0 10px 28px rgba(25, 55, 90, 0.16);
+}
+
+.cot-trai {
+    padding: 24px 18px;
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: #1565C0;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.cot-trai h1 {
+    margin: 4px 0 3px;
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+.chuc-danh {
+    margin: 0;
+    color: #EAF3FF;
+    font-size: 13px;
+}
+
+.lien-he {
+    margin: 17px 0 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.95;
+}
+
+.lien-he li {
+    overflow-wrap: anywhere;
+}
+
+.bieu-tuong {
+    display: inline-block;
+    width: 17px;
+    font-weight: bold;
+}
+
+.cot-phai {
+    padding: 22px 25px;
+    background: #FFFFFF;
+}
+
+.cot-phai section {
+    margin: 0 0 13px;
+}
+
+.cot-phai h3 {
+    margin: 0 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e3ebf5;
+    color: #1565C0;
+    font-size: 15px;
+}
+
+.cot-phai p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.ky-nang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.ky-nang span {
+    padding: 5px 13px;
+    border-radius: 20px;
+    background: #E4F0FC;
+    color: #24527C;
+    font-size: 11px;
+}
+
+.cac-lien-ket a {
+    color: #24649C;
+    text-decoration: underline;
+}
+
+.cac-lien-ket span {
+    margin: 0 4px;
+    color: #555555;
+}
+
+@media (max-width: 650px) {
+    body {
+        align-items: flex-start;
+        padding: 16px 10px;
+    }
+
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai {
+        padding: 24px 20px;
+    }
+
+    .lien-he {
+        max-width: 230px;
+        margin: 17px auto 0;
+    }
+
+    .cot-phai {
+        padding: 22px 20px;
+    }
+}
