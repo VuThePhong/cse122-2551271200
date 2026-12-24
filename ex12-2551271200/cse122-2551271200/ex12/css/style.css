@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 16px;
+    background-color: #e2e8f0;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+.khung-bai {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tolich {
+    padding: 25px 15px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+}
+
+.ngay {
+    margin: 12px 0 0;
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+}
+
+.chao {
+    margin: 16px 0;
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+}
+
+#formlich {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 10px;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+}
+
+.truong {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+}
+
+.truong label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.truong input {
+    width: 65px;
+    padding: 8px 4px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    text-align: center;
+}
+
+#formlich button {
+    padding: 9px 10px;
+    border: 0;
+    border-radius: 5px;
+    background: #1565C0;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#formlich button:hover {
+    background: #0D47A1;
+}
+
+@media (max-width: 420px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    .khung-bai {
+        padding: 15px;
+    }
+
+    #formlich {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
